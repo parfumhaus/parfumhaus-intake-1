@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "@netlify/blobs": "^6.6.0",
+    "@netlify/blobs": "latest",
     "nanoid": "^5.0.7"
   }
 }
